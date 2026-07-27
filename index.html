@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Concept — Petra Neumannova, Personal Trainer</title>
+<style>
+:root{--paper:#FAF9F5;--forest:#2C3B30;--sage:#A8B5A0;--rust:#B5502F;--ink:#20281F;--line:#DFDDD2;--pad:clamp(20px,5vw,70px)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.65 -apple-system,"SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.ser{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-weight:400}
+.concept{background:var(--forest);color:var(--paper);font-size:12px;padding:9px var(--pad);text-align:center}.concept b{color:var(--sage)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:24px var(--pad);border-bottom:1px solid var(--line)}
+.brand{font-size:15px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.navlinks{display:flex;gap:30px;font-size:14px}.navlinks a{text-decoration:none;opacity:.6}.navlinks a:hover{opacity:1;color:var(--rust)}
+@media(max-width:900px){.navlinks{display:none}}
+.btn{display:inline-block;background:var(--forest);color:var(--paper);text-decoration:none;font-weight:600;font-size:14.5px;padding:14px 28px;border-radius:3px;transition:.2s}
+.btn:hover{background:var(--rust)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--forest);background:transparent;color:var(--forest)}
+.btn.sage{background:var(--sage);color:var(--forest)}.btn.sage:hover{background:var(--paper)}
+
+.hero{padding:clamp(44px,7vw,96px) var(--pad);max-width:960px}
+.tagline{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin-bottom:26px}
+h1{font-size:clamp(40px,6.2vw,76px);line-height:1.06;letter-spacing:-.02em;max-width:19ch}
+h1 em{font-style:italic;color:var(--rust)}
+.sub{font-size:clamp(17px,1.8vw,20.5px);max-width:50ch;margin-top:28px;opacity:.74}
+.acts{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;align-items:center}
+
+.bandimg{display:grid;grid-template-columns:2fr 1fr;gap:14px;padding:0 var(--pad)}
+@media(max-width:820px){.bandimg{grid-template-columns:1fr}}
+.slot{position:relative;background:linear-gradient(150deg,var(--forest),#44584A 55%,var(--sage));display:grid;place-items:center;border-radius:3px;overflow:hidden}
+.slot::after{content:"";position:absolute;inset:0;opacity:.2;background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 7px)}
+.slot .tag{position:relative;z-index:2;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;border:1px dashed rgba(255,255,255,.6);padding:11px 18px;text-align:center}
+.wide{aspect-ratio:16/9}.tall{aspect-ratio:3/4}.sq{aspect-ratio:1/1}
+
+section{padding:clamp(56px,8vw,108px) var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin-bottom:18px}
+h2{font-size:clamp(30px,4.6vw,52px);line-height:1.12;letter-spacing:-.02em;max-width:19ch}
+.lede{font-size:clamp(16.5px,1.7vw,19px);opacity:.75;max-width:58ch;margin-top:20px}
+
+.pull{background:var(--forest);color:var(--paper);padding:clamp(44px,7vw,96px) var(--pad)}
+.pull blockquote{font-size:clamp(24px,3.8vw,44px);line-height:1.22;max-width:24ch}
+.pull .sig{margin-top:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.55}
+
+.thennow{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:50px;border-top:1px solid var(--line)}
+@media(max-width:820px){.thennow{grid-template-columns:1fr}}
+.tn{padding:36px 40px 36px 0;border-bottom:1px solid var(--line)}
+.tn:nth-child(even){padding-left:40px;border-left:1px solid var(--line)}
+@media(max-width:820px){.tn:nth-child(even){padding-left:0;border-left:none}.tn{padding-right:0}}
+.tn h3{font-size:13px;letter-spacing:.18em;text-transform:uppercase;opacity:.45;margin-bottom:14px}
+.tn p{font-size:17.5px;line-height:1.55}
+
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+@media(max-width:820px){.svc{grid-template-columns:1fr}}
+.s{padding:30px 36px 30px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:18px;align-items:start}
+.s:nth-child(even){padding-left:36px;border-left:1px solid var(--line)}
+@media(max-width:820px){.s:nth-child(even){padding-left:0;border-left:none}.s{padding-right:0}}
+.s .n{font-size:12px;letter-spacing:.14em;opacity:.38;padding-top:4px}
+.s h4{font-size:19px;font-weight:500;margin-bottom:6px}.s p{opacity:.72;font-size:15.5px}
+
+.quals{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.q{border:1px solid var(--line);border-radius:3px;padding:10px 17px;font-size:13.5px;background:#fff}
+.q.on{background:var(--sage);border-color:var(--sage);color:var(--forest);font-weight:600}
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line)}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+.quote{padding:30px 28px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.quote:last-child{border-right:none}
+.quote p{font-size:16.5px;opacity:.4}.quote .who{margin-top:16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.38}
+
+.book{background:var(--forest);color:var(--paper);padding:clamp(48px,8vw,104px) var(--pad);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,68px);align-items:center}
+@media(max-width:940px){.book{grid-template-columns:1fr}}
+.book h2{color:#fff}.book .lede{opacity:.75}.book .eyebrow{color:var(--sage)}
+.crow{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid rgba(250,249,245,.16);font-size:15.5px}
+.crow span:first-child{opacity:.5;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding-top:3px}
+.crow a{text-decoration:none;border-bottom:1px solid var(--sage);padding-bottom:2px}
+footer{padding:38px var(--pad) 54px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;opacity:.6}
+.disclaimer{background:#F1EFE7;padding:22px var(--pad);font-size:12.5px;line-height:1.6;opacity:.85}
+</style></head><body>
+
+<div class="concept">Unofficial design concept — <b>not commissioned, approved, or operated by Petra Neumannova</b></div>
+
+<nav><div class="brand">Coach Petra</div>
+<div class="navlinks"><a href="#story">My story</a><a href="#how">How we work</a><a href="#what">What I help with</a><a href="#book">Get in touch</a></div>
+<a class="btn line" href="#book">Get in touch</a></nav>
+
+<header class="hero">
+<div class="tagline">Personal training · PureGym Watford Waterfields</div>
+<h1 class="ser">I know it's hard to ask for help. <em>I was a beginner too.</em></h1>
+<p class="sub">One-to-one coaching in Watford for people who find the gym overwhelming — because I found it overwhelming, and I remember exactly what that felt like.</p>
+<div class="acts"><a class="btn" href="#book">Arrange a first chat</a><a class="btn line" href="#story">Read my story</a></div>
+</header>
+
+<div class="bandimg">
+<div class="slot wide"><div class="tag">Wide photo — you coaching</div></div>
+<div class="slot tall"><div class="tag">Portrait</div></div>
+</div>
+
+<section id="story"><div class="eyebrow">My story</div>
+<h2 class="ser">I was weak, exhausted, and intimidated by the room.</h2>
+<p class="lede">When I started, my body was in poor shape after years of partying, binge eating and not sleeping properly. I struggled through my first sessions and felt like everyone could tell.</p>
+<p class="lede">What kept me coming back wasn't discipline. It was the way I felt for hours afterwards — that total-body high you only get from having actually done the thing.</p>
+<div class="thennow">
+<div class="tn"><h3>What I expected</h3><p>That I'd be judged, that I'd need to already know what I was doing, and that it would only work if I was miserable throughout.</p></div>
+<div class="tn"><h3>What actually happened</h3><p>Nobody was watching. The first weeks were the hardest and then they weren't. And the good bit turned out to be how I felt the rest of the day.</p></div>
+</div></section>
+
+<div class="pull"><blockquote class="ser">Just like many of my clients, I was once a beginner. So I understand how confusing it is to get started.</blockquote>
+<div class="sig">Petra Neumannova</div></div>
+
+<section id="how"><div class="eyebrow">How we work</div>
+<h2 class="ser">Bespoke plans, honest pace, no theatrics.</h2>
+<p class="lede">Every plan I write is built around your starting point rather than an ideal one. If you've got an old injury, a job that eats your evenings, or a history of quitting in week three, we plan for that rather than pretending it isn't there.</p>
+<div class="svc">
+<div class="s"><div class="n">01</div><div><h4>Bespoke plan</h4><p>Written for your week, your body and your goal. Adjusted as those change, because they will.</p></div></div>
+<div class="s"><div class="n">02</div><div><h4>Persistent motivation</h4><p>The part most people actually need. Accountability that doesn't tip over into being told off.</p></div></div>
+<div class="s"><div class="n">03</div><div><h4>Injury prevention &amp; rehab</h4><p>Training around what hurts, and gradually making it hurt less. Function before load, always.</p></div></div>
+<div class="s"><div class="n">04</div><div><h4>Nutrition guidance</h4><p>Practical food advice for real weeks. No eliminating everything you like on day one.</p></div></div>
+</div>
+</section>
+
+<section id="what" style="padding-top:0"><div class="eyebrow">Qualifications</div>
+<h2 class="ser">Trained in South Africa, qualified in the UK.</h2>
+<p class="lede">A National Diploma in Fitness and Sport Conditioning from ETA College in South Africa, alongside UK Level 3 personal training registered with CIMSPA.</p>
+<div class="quals"><span class="q on">CIMSPA UK Level 3 Personal Training</span><span class="q">ETA College SA — National Diploma, Fitness &amp; Sport Conditioning</span><span class="q">Emergency First Aid at Work</span></div>
+<div class="quotes">
+<div class="quote"><p>"A client's own words about where they started and where they are now."</p><div class="who">First name, Watford</div></div>
+<div class="quote"><p>"Written quotes only — no client photographs unless they've explicitly agreed."</p><div class="who">First name, Bushey</div></div>
+<div class="quote"><p>"Three short quotes carry this whole section."</p><div class="who">First name, Garston</div></div>
+</div></section>
+
+<div class="book" id="book">
+<div><div class="eyebrow">Get in touch</div>
+<h2 class="ser">Asking is the hardest session. The rest is easier.</h2>
+<p class="lede">Send me a message with roughly where you're at. There's no assessment and nothing to prepare.</p>
+<div class="acts"><a class="btn sage" href="tel:+447802509626">Call or text</a><a class="btn line" style="box-shadow:inset 0 0 0 1.5px rgba(250,249,245,.4);color:var(--paper)" href="mailto:coachpetrauk@gmail.com">Email</a></div></div>
+<div>
+<div class="crow"><span>Phone</span><a href="tel:+447802509626">+44 7802 509626</a></div>
+<div class="crow"><span>Email</span><a href="mailto:coachpetrauk@gmail.com">coachpetrauk@gmail.com</a></div>
+<div class="crow"><span>Based at</span><span>PureGym Watford Waterfields</span></div>
+<div class="crow"><span>Also covers</span><span>Watford · Bushey · Garston</span></div>
+</div></div>
+
+<footer><div><b>Petra Neumannova</b> — Personal Trainer, Watford</div><div>Unofficial design concept · not a live website</div></footer>
+<div class="disclaimer"><b>About this page.</b> A speculative design concept produced without instruction from Petra Neumannova; not commissioned, approved, or operated by her. Marked <code>noindex,nofollow,noarchive</code>; no forms, no data collection. Text is drawn from her publicly listed PureGym trainer profile and rewritten. All image positions are empty placeholders — no photograph has been copied. Testimonials are blank placeholders, not real quotes. Removed immediately on request.</div>
+</body></html>
